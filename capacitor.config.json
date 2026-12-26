@@ -1,0 +1,9 @@
+{
+  "appId": "id.awasemak.game",
+  "appName": "Awas Emak!",
+  "webDir": "dist",
+  "backgroundColor": "#f6e9ca",
+  "android": {
+    "allowMixedContent": false
+  }
+}

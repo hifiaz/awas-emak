@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
+    <meta name="theme-color" content="#f6e9ca" />
+    <meta name="description" content="Awas Emak! Endless runner 3D di gang kampung. Hindari halangan dan kejar jarak terjauh." />
+    <title>Awas Emak! — Lari dari Gang</title>
+  </head>
+  <body>
+    <div id="app">
+      <div id="scene" aria-hidden="true"></div>
+      <div class="grain" aria-hidden="true"></div>
+      <header class="topbar">
+        <div class="brand"><span class="brand-mark">✳</span><span>AWAS<br /><b>EMAK!</b></span></div>
+        <div class="topbar-right"><span class="topbar-tag">GANG RUNNER · 3D</span><button id="sound-btn" class="icon-btn" aria-label="Matikan suara" title="Suara">♪</button></div>
+      </header>
+
+      <div id="hud" class="hud hidden" aria-live="off">
+        <div class="score-card"><span class="eyebrow">JARAK TEMPUH</span><span class="score-value"><span id="distance">0</span><small>m</small></span></div>
+        <div class="hud-right"><div class="best-card"><span class="eyebrow">REKOR</span><strong id="hud-best">0 m</strong></div><button id="pause-btn" class="pause-btn" aria-label="Jeda permainan">Ⅱ</button></div>
+      </div>
+
+      <main id="menu" class="overlay menu">
+        <div class="menu-content">
+          <div class="edition"><span class="edition-line"></span> PETUALANGAN DARI GANG SEBELAH <span class="edition-line"></span></div>
+          <h1>AWAS<br /><em>EMAK!</em></h1>
+          <p class="menu-sub">Belanjaan banyak. Jalanan penuh kejutan.<br />Bantu Emak lari sejauh mungkin!</p>
+          <button id="start-btn" class="primary-btn"><span>AYO LARI!</span><span class="btn-arrow">↗</span></button>
+          <div class="menu-best"><span>REKOR TERJAUH</span><strong id="menu-best">0 m</strong></div>
+        </div>
+        <div class="menu-footer"><div class="instructions"><div><span class="control-icon">← →</span><span>Geser lajur</span></div><div><span class="control-icon">↑</span><span>Lompat</span></div><div><span class="control-icon touch-icon">↔</span><span>Geser layar di HP</span></div></div><span class="foot-note">HATI-HATI DI JALAN, MAK!</span></div>
+      </main>
+
+      <section id="pause-screen" class="overlay modal-screen hidden" aria-labelledby="pause-title">
+        <div class="modal"><span class="modal-kicker">TARIK NAPAS DULU</span><h2 id="pause-title">Lagi <em>jeda.</em></h2><p>Gang ini nggak ke mana-mana, Mak.</p><button id="resume-btn" class="primary-btn"><span>LANJUT LARI</span><span class="btn-arrow">↗</span></button><button id="pause-home-btn" class="text-btn">Kembali ke menu</button></div>
+      </section>
+      <section id="gameover-screen" class="overlay modal-screen hidden" aria-labelledby="gameover-title">
+        <div class="modal"><span class="modal-kicker" id="gameover-kicker">ADUH, MAK!</span><h2 id="gameover-title">Ketemu <em>halangan!</em></h2><p id="gameover-line">Nggak apa-apa. Coba lagi, yuk!</p><div class="result"><div><span>JARAKMU</span><strong id="final-distance">0 m</strong></div><div><span>REKOR</span><strong id="final-best">0 m</strong></div></div><button id="retry-btn" class="primary-btn"><span>COBA LAGI</span><span class="btn-arrow">↗</span></button><button id="gameover-home-btn" class="text-btn">Kembali ke menu</button></div>
+      </section>
+      <div id="mobile-controls" class="mobile-controls hidden"><div class="move-controls"><button id="left-btn" aria-label="Geser ke kiri">←</button><button id="right-btn" aria-label="Geser ke kanan">→</button></div><button id="jump-btn" class="jump-btn" aria-label="Lompat">LOMPAT ↑</button></div>
+      <div id="hint" class="hint hidden">GESER UNTUK MENGHINDAR · LOMPAT LEWATI EMBER</div>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
