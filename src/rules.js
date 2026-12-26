@@ -1,4 +1,4 @@
-export const LANES = [-3.1, 0, 3.1];
+export const LANES = [2.2, 0, -2.2];
 export const STORAGE_KEY = 'awas-emak-best-v1';
 export const INITIAL_SPEED = 15;
 export const MAX_SPEED = 27;
@@ -12,6 +12,15 @@ export function collision(playerLane, playerHeight, obstacle) {
   if (obstacle.kind === 'bucket') return playerHeight < 1.15;
   if (obstacle.kind === 'barrier') return playerHeight < 1.45;
   return true;
+}
+
+export function collisionAlongPath(playerLane, playerHeight, obstacle, previousZ) {
+  const closestZ = Math.max(obstacle.z, Math.min(0, previousZ));
+  return collision(playerLane, playerHeight, { ...obstacle, z: closestZ });
+}
+
+export function collectedCoin(playerLane, coinLane, previousZ, currentZ) {
+  return playerLane === coinLane && previousZ >= -1.25 && currentZ <= 1.25;
 }
 
 export function nextLane(current, direction) {

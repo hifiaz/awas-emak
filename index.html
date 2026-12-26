@@ -18,7 +18,7 @@
 
       <div id="hud" class="hud hidden" aria-live="off">
         <div class="score-card"><span class="eyebrow">JARAK TEMPUH</span><span class="score-value"><span id="distance">0</span><small>m</small></span></div>
-        <div class="hud-right"><div class="best-card"><span class="eyebrow">REKOR</span><strong id="hud-best">0 m</strong></div><button id="pause-btn" class="pause-btn" aria-label="Jeda permainan">Ⅱ</button></div>
+        <div class="hud-right"><div class="coin-card"><span class="eyebrow">KOIN</span><strong><span class="coin-symbol">●</span> <span id="coin-count">0</span></strong></div><div class="best-card"><span class="eyebrow">REKOR</span><strong id="hud-best">0 m</strong></div><button id="pause-btn" class="pause-btn" aria-label="Jeda permainan">Ⅱ</button></div>
       </div>
 
       <main id="menu" class="overlay menu">
@@ -36,7 +36,7 @@
         <div class="modal"><span class="modal-kicker">TARIK NAPAS DULU</span><h2 id="pause-title">Lagi <em>jeda.</em></h2><p>Gang ini nggak ke mana-mana, Mak.</p><button id="resume-btn" class="primary-btn"><span>LANJUT LARI</span><span class="btn-arrow">↗</span></button><button id="pause-home-btn" class="text-btn">Kembali ke menu</button></div>
       </section>
       <section id="gameover-screen" class="overlay modal-screen hidden" aria-labelledby="gameover-title">
-        <div class="modal"><span class="modal-kicker" id="gameover-kicker">ADUH, MAK!</span><h2 id="gameover-title">Ketemu <em>halangan!</em></h2><p id="gameover-line">Nggak apa-apa. Coba lagi, yuk!</p><div class="result"><div><span>JARAKMU</span><strong id="final-distance">0 m</strong></div><div><span>REKOR</span><strong id="final-best">0 m</strong></div></div><button id="retry-btn" class="primary-btn"><span>COBA LAGI</span><span class="btn-arrow">↗</span></button><button id="gameover-home-btn" class="text-btn">Kembali ke menu</button></div>
+        <div class="modal"><span class="modal-kicker" id="gameover-kicker">ADUH, MAK!</span><h2 id="gameover-title">Ketemu <em>halangan!</em></h2><p id="gameover-line">Nggak apa-apa. Coba lagi, yuk!</p><div class="result"><div><span>JARAKMU</span><strong id="final-distance">0 m</strong></div><div><span>REKOR</span><strong id="final-best">0 m</strong></div><div><span>KOIN</span><strong id="final-coins">0</strong></div></div><button id="retry-btn" class="primary-btn"><span>COBA LAGI</span><span class="btn-arrow">↗</span></button><button id="gameover-home-btn" class="text-btn">Kembali ke menu</button></div>
       </section>
       <div id="mobile-controls" class="mobile-controls hidden"><div class="move-controls"><button id="left-btn" aria-label="Geser ke kiri">←</button><button id="right-btn" aria-label="Geser ke kanan">→</button></div><button id="jump-btn" class="jump-btn" aria-label="Lompat">LOMPAT ↑</button></div>
       <div id="hint" class="hint hidden">GESER UNTUK MENGHINDAR · LOMPAT LEWATI EMBER</div>
